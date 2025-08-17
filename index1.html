@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProDigy Infotech - Task 01</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e0f7fa, #ffffff);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Navigation Styles */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: transparent;
+      transition: all 0.3s ease;
+      z-index: 1000;
+    }
+
+    nav.scrolled {
+      background: linear-gradient(90deg, #0072ff, #00c6ff);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    nav h1 {
+      color: #0072ff;
+      margin: 0;
+      font-size: 24px;
+      transition: color 0.3s;
+    }
+
+    nav.scrolled h1 {
+      color: #fff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      color: #0072ff;
+      transition: color 0.3s, transform 0.2s;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    nav ul li a:hover {
+      color: #fff;
+      background: #0072ff;
+      transform: scale(1.1);
+    }
+
+    nav.scrolled ul li a {
+      color: #fff;
+    }
+
+    nav.scrolled ul li a:hover {
+      background: #fff;
+      color: #0072ff;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(120deg, #89f7fe, #66a6ff);
+      color: #fff;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+    }
+
+    /* Content Sections */
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    section h3 {
+      font-size: 28px;
+      color: #0072ff;
+      margin-bottom: 15px;
+    }
+
+    section p {
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 17px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <h1>ProDigy Infotech</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">Comillas Negras</a></li>
+      <li><a href="#task">Task-01</a></li>
+      <li><a href="#landing">Landing Page</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <div id="home" class="hero">
+    <h2>Welcome to ProDigy Infotech</h2>
+    <p>01 - Comillas Negras | Task-01 | Responsive Landing Page</p>
+  </div>
+
+  <!-- About Section -->
+  <section id="about">
+    <h3>Comillas Negras</h3>
+    <p>
+      Comillas Negras represents creativity and professionalism in digital solutions.
+      As part of ProDigy Infotech, this task explores modern, responsive, and interactive web design.
+    </p>
+  </section>
+
+  <!-- Task Section -->
+  <section id="task">
+    <h3>Task - 01</h3>
+    <p>
+      The objective of this task is to create a responsive landing page with an interactive navigation menu that enhances user experience with style changes on hover and scroll.
+    </p>
+  </section>
+
+  <!-- Landing Section -->
+  <section id="landing">
+    <h3>Responsive Landing Page</h3>
+    <p>
+      This landing page demonstrates a clean design with dynamic navigation, gradients, and smooth transitions — making it user-friendly and visually appealing.
+    </p>
+  </section>
+
+  <script>
+    // Change nav style on scroll
+    window.addEventListener("scroll", function() {
+      const navbar = document.getElementById("navbar");
+      navbar.classList.toggle("scrolled", window.scrollY > 50);
+    });
+  </script>
+
+</body>
+</html>
+
